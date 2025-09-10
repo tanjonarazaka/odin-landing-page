@@ -1,0 +1,122 @@
+body {
+    font-family: Roboto;
+    margin: 0;
+}
+
+header, .hero-section {
+    background-color: #1F2937;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 200px;
+}
+
+.left-header {
+    font-weight: 900;
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.right-header a {
+    margin-left: 20px;
+}
+
+p {
+    margin: 0;
+}
+
+.hero-section {
+    padding: 100px 200px;
+}
+
+.hero-info {
+    width: 480px;
+}
+
+.hero-title {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-text, .right-header a {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+
+.bmw {
+    height: 200px;
+    width: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.sign-up-button {
+    background-color: #3882f6;
+    border: none;
+    color: white;
+    font-weight: 900;
+    padding: 6px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+.info-title {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 50px;
+}
+
+.info-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 160px;
+}
+
+.card-image {
+    height: 160px;
+    width: 160px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card-text {
+    margin-top: 5px;
+    text-align: center;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    padding: 90px 300px;
+}
+
+.quote {
+    font-size: 36px;
+    font-weight: 300;
+    font-style: italic;
+    color: #1F2937;
+    margin-bottom: 10px;
+}
+
+.author {
+    text-align: end;
+    font-weight: 900;
+}
