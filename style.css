@@ -8,7 +8,7 @@ header, .hero-section {
     color: white;
     display: flex;
     justify-content: space-between;
-    padding: 10px 200px;
+    padding: 20px 200px;
 }
 
 .left-header {
@@ -119,4 +119,50 @@ p {
 .author {
     text-align: end;
     font-weight: 900;
+}
+
+.action-section {
+    display: flex;
+    justify-content: center;
+    padding: 80px 200px;
+}
+
+.call-container {
+    background-color: #3882f6;
+    width: 800px;
+    padding: 30px 80px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.call-title {
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.call-text {
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+.call-button {
+    background-color: #3882f6;
+    border-style: solid;
+    border-width: 1px;
+    color: #f9faf8;
+    border-color: #f9faf8;
+    border-radius: 5px;
+    padding: 0px 30px;
+}
+
+footer {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.copy {
+    color: #f9faf8;
 }
